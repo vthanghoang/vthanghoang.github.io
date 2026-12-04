@@ -24,7 +24,7 @@ ninja.data = [{
             window.location.href = "/projects/";
           },
         },{id: "nav-network",
-          title: "Network",
+          title: "network",
           description: "Advisors and colleagues who have shaped my research, engineering, and education work.",
           section: "Navigation",
           handler: () => {
