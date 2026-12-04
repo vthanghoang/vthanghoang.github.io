@@ -652,6 +652,17 @@ html[data-theme="dark"] .network-card {
   background: transparent;
 }
 
+// The supplied Kha portrait includes a decorative frame in the source image;
+// crop it visually so all profile portraits share the same frameless treatment.
+.network-photo-kha {
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.network-photo-kha img {
+  transform: scale(1.1);
+}
+
 .network-person h3 {
   margin: 0.85rem 0 0.35rem;
   font-size: 1.08rem;

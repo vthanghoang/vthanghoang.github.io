@@ -39,7 +39,7 @@ nav_order: 4
   </article>
 
   <article class="network-person">
-    <a class="network-photo-link" href="https://drive.google.com/file/d/13LiRbks43R7QY0a4IwiRMQo9bkjJVKoX/view" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/nguyen-ngoc-tram-kha.png' | relative_url }}" alt="MEd. Nguyen Ngoc Tram Kha"></a>
+    <a class="network-photo-link network-photo-kha" href="https://drive.google.com/file/d/13LiRbks43R7QY0a4IwiRMQo9bkjJVKoX/view" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/nguyen-ngoc-tram-kha.png' | relative_url }}" alt="MEd. Nguyen Ngoc Tram Kha"></a>
     <h3><a href="https://drive.google.com/file/d/13LiRbks43R7QY0a4IwiRMQo9bkjJVKoX/view" target="_blank" rel="noopener">MEd. Nguyen Ngoc Tram Kha</a></h3>
     <p class="network-role">STEAM Academic Manager · Curriculum Developer</p>
     <p class="network-affiliation"><strong>Affiliation:</strong> LYDEdu-STEAM, L.Y.D.I.N.C Ltd. Co.</p>
