@@ -18,7 +18,7 @@ nav_order: 4
     <a class="network-photo-link" href="https://docs.google.com/document/d/1PdTzpTR94o4WjirWe6AoQAlax3Ss6_Jx/edit#heading=h.xqa4ph5hikcq" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/pham-van-tuan.png' | relative_url }}" alt="Assoc. Prof. Dr. Pham Van Tuan"></a>
     <h3><a href="https://docs.google.com/document/d/1PdTzpTR94o4WjirWe6AoQAlax3Ss6_Jx/edit#heading=h.xqa4ph5hikcq" target="_blank" rel="noopener">Assoc. Prof. Dr. Pham Van Tuan</a></h3>
     <p class="network-role">Quality Assurance Analyst · AUN-QA Lead Assessor</p>
-    <p class="network-affiliation"><strong>Affiliation:</strong> LYDINC Institute of Education and Engineering–Technology; University of Science and Technology, University of Danang.</p>
+    <p class="network-affiliation"><strong>Affiliation:</strong> LYDINC Institute of Education and Engineering–Technology.</p>
     <p class="network-interests"><strong>Research interests:</strong> Smart city, artificial intelligence, speech and image processing, internal quality assurance, CDIO, and outcome-based education.</p>
   </article>
 
@@ -39,11 +39,11 @@ nav_order: 4
   </article>
 
   <article class="network-person">
-    <a class="network-photo-link" href="https://drive.google.com/file/d/13LiRbks43R7QY0a4IwiRMQo9bkjJVKoX/view" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/nguyen-ngoc-tram-kha.svg' | relative_url }}" alt="MEd. Nguyen Ngoc Tram Kha"></a>
+    <a class="network-photo-link" href="https://drive.google.com/file/d/13LiRbks43R7QY0a4IwiRMQo9bkjJVKoX/view" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/nguyen-ngoc-tram-kha.png' | relative_url }}" alt="MEd. Nguyen Ngoc Tram Kha"></a>
     <h3><a href="https://drive.google.com/file/d/13LiRbks43R7QY0a4IwiRMQo9bkjJVKoX/view" target="_blank" rel="noopener">MEd. Nguyen Ngoc Tram Kha</a></h3>
-    <p class="network-role">STEM and Learning-Design Advisor</p>
-    <p class="network-affiliation"><strong>Affiliation:</strong> LYDINC Institute of Education and Engineering–Technology.</p>
-    <p class="network-interests"><strong>Research interests:</strong> STEM learning design, Robotics education, project-based learning, and student mentoring.</p>
+    <p class="network-role">STEAM Academic Manager · Curriculum Developer</p>
+    <p class="network-affiliation"><strong>Affiliation:</strong> LYDEdu-STEAM, L.Y.D.I.N.C Ltd. Co.</p>
+    <p class="network-interests"><strong>Research interests:</strong> Physics education, STEAM curriculum design, CDIO-based STEAM programmes, teacher professional development, and educational innovation.</p>
   </article>
 </div>
 
@@ -55,7 +55,7 @@ nav_order: 4
     <h3><a href="https://www.linkedin.com/in/xuan-dat-ho/" target="_blank" rel="noopener">Ho Xuan Dat</a></h3>
     <p class="network-role">PhD Candidate · Research Collaborator</p>
     <p class="network-affiliation"><strong>Affiliation:</strong> Deakin Applied Artificial Intelligence Initiative.</p>
-    <p class="network-interests"><strong>Research interests:</strong> Graph neural networks, local large language models, and Linux-based AI systems.</p>
+    <p class="network-interests"><strong>Research interests:</strong> AI for Science, physics-informed machine learning, and learned simulators for particle dynamics.</p>
   </article>
 
   <article class="network-person">
@@ -63,7 +63,7 @@ nav_order: 4
     <h3><a href="https://www.linkedin.com/in/ha-tran-5b65b2247/" target="_blank" rel="noopener">Ha Tran</a></h3>
     <p class="network-role">Research Collaborator</p>
     <p class="network-affiliation"><strong>Affiliation:</strong> LYDINC research network.</p>
-    <p class="network-interests"><strong>Research interests:</strong> Not stated on the accessible public profile; see the linked profile for current research information.</p>
+    <p class="network-interests"><strong>Research interests:</strong> Quantum computing and machine learning, deep learning, and speech and motion signal processing.</p>
   </article>
 
   <article class="network-person">
@@ -71,6 +71,6 @@ nav_order: 4
     <h3>Tran Nguyen Khanh</h3>
     <p class="network-role">Engineer · Embedded-IoT Collaborator</p>
     <p class="network-affiliation"><strong>Affiliation:</strong> University of Science and Technology, University of Danang.</p>
-    <p class="network-interests"><strong>Research interests:</strong> Add from an official profile or CV when available.</p>
+    <p class="network-interests"><strong>Research interests:</strong> Control automation engineering and electrical systems.</p>
   </article>
 </div>
