@@ -61,7 +61,7 @@ nav_order: 4
   <article class="network-person">
     <a class="network-photo-link" href="https://www.linkedin.com/in/ha-tran-5b65b2247/" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/ha-tran.png' | relative_url }}" alt="Ha Tran"></a>
     <h3><a href="https://www.linkedin.com/in/ha-tran-5b65b2247/" target="_blank" rel="noopener">Ha Tran</a></h3>
-    <p class="network-role">>PhD Candidate</p>
+    <p class="network-role">PhD Candidate</p>
     <p class="network-affiliation"><strong>Affiliation:</strong> Deakin University.</p>
     <p class="network-interests"><strong>Research interests:</strong> Quantum computing and machine learning, deep learning, and speech and motion signal processing.</p>
   </article>
@@ -69,8 +69,8 @@ nav_order: 4
   <article class="network-person">
     <a class="network-photo-link" href="https://www.linkedin.com/in/nguyen-khanh-tran-850686428/" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/tran-nguyen-khanh.png' | relative_url }}" alt="Tran Nguyen Khanh"></a>
     <h3><a href="https://www.linkedin.com/in/nguyen-khanh-tran-850686428/" target="_blank" rel="noopener">Tran Nguyen Khanh</a></h3>
-    <p class="network-role">Engineer · Embedded-IoT Collaborator</p>
-    <p class="network-affiliation"><strong>Affiliation:</strong> University of Science and Technology, University of Danang.</p>
+    <p class="network-role">Engineer</p>
+    <p class="network-affiliation"><strong>Affiliation:</strong> REFINE Engineering, Singapore.</p>
     <p class="network-interests"><strong>Research interests:</strong> Control automation engineering and electrical systems.</p>
   </article>
 </div>
