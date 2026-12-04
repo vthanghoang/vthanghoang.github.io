@@ -630,9 +630,9 @@ html[data-theme="dark"] .network-card {
 
 .network-photo-link {
   display: block;
-  padding: 0.55rem;
-  border: 1px solid #bca65f;
-  background: #c9b574;
+  padding: 0;
+  border: 0;
+  background: transparent;
   transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
@@ -647,9 +647,9 @@ html[data-theme="dark"] .network-card {
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  border: 6px solid #f7f4ec;
-  border-radius: 18px;
-  background: #f7f4ec;
+  border: 0;
+  border-radius: 14px;
+  background: transparent;
 }
 
 .network-person h3 {

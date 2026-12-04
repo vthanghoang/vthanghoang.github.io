@@ -67,8 +67,8 @@ nav_order: 4
   </article>
 
   <article class="network-person">
-    <div class="network-photo-link"><img src="{{ '/assets/img/network/tran-nguyen-khanh.svg' | relative_url }}" alt="Tran Nguyen Khanh"></div>
-    <h3>Tran Nguyen Khanh</h3>
+    <a class="network-photo-link" href="https://www.linkedin.com/in/nguyen-khanh-tran-850686428/" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/tran-nguyen-khanh.png' | relative_url }}" alt="Tran Nguyen Khanh"></a>
+    <h3><a href="https://www.linkedin.com/in/nguyen-khanh-tran-850686428/" target="_blank" rel="noopener">Tran Nguyen Khanh</a></h3>
     <p class="network-role">Engineer · Embedded-IoT Collaborator</p>
     <p class="network-affiliation"><strong>Affiliation:</strong> University of Science and Technology, University of Danang.</p>
     <p class="network-interests"><strong>Research interests:</strong> Control automation engineering and electrical systems.</p>
