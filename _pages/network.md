@@ -17,16 +17,16 @@ nav_order: 4
   <article class="network-person">
     <a class="network-photo-link" href="https://docs.google.com/document/d/1PdTzpTR94o4WjirWe6AoQAlax3Ss6_Jx/edit#heading=h.xqa4ph5hikcq" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/pham-van-tuan.png' | relative_url }}" alt="Assoc. Prof. Dr. Pham Van Tuan"></a>
     <h3><a href="https://docs.google.com/document/d/1PdTzpTR94o4WjirWe6AoQAlax3Ss6_Jx/edit#heading=h.xqa4ph5hikcq" target="_blank" rel="noopener">Assoc. Prof. Dr. Pham Van Tuan</a></h3>
-    <p class="network-role">Quality Assurance Analyst · AUN-QA Lead Assessor</p>
+    <p class="network-role">Vice-Director and Rector, LYDINC Institute of Education and Engineering-Technology, LYDINC Ltd. Co. · AUN-QA Lead Assessor; QAA Assessor; ASIIN Assessor; Vietnam Accreditor</p>
     <p class="network-affiliation"><strong>Affiliation:</strong> LYDINC Institute of Education and Engineering–Technology.</p>
-    <p class="network-interests"><strong>Research interests:</strong> Smart city, artificial intelligence, speech and image processing, internal quality assurance, CDIO, and outcome-based education.</p>
+    <p class="network-interests"><strong>Research interests:</strong> Artificial Intelligence and Big Data to Enhance Quality Assurance, Higher Education Strategic KPIs Development, Higher Education Policy Innovation, Competency-based education and Outcome-based Education, CDIO Framework for Curriculum Design and Development, Internal Quality Assurance; External Quality Assurance, Smart City, Artificial Intelligence and Applications, Smart Healthcare in Applications and Devices, Speech/ Image/Audio/Video Processing and Applications, IoT and AI-based Embedded System</p>
   </article>
 
   <article class="network-person">
     <a class="network-photo-link" href="https://docs.google.com/document/d/1UgY2hpd94QG-qj8DQ4h4g__dnXML5oqb/edit#heading=h.gjdgxs" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/nguyen-thi-anh-thu.png' | relative_url }}" alt="Dr. Nguyen Thi Anh Thu"></a>
     <h3><a href="https://docs.google.com/document/d/1UgY2hpd94QG-qj8DQ4h4g__dnXML5oqb/edit#heading=h.gjdgxs" target="_blank" rel="noopener">Dr. Nguyen Thi Anh Thu</a></h3>
-    <p class="network-role">Founder and Vice-Director · Academic Lead</p>
-    <p class="network-affiliation"><strong>Affiliation:</strong> Faculty of Advanced Science and Technology, University of Danang; LYDINC Institute of Education and Engineering–Technology.</p>
+    <p class="network-role">Founder, Vice Director, L.Y.D.I.N.C Academic Lead and Training Expert in Professional Development, STEAM Education and Innovation</p>
+    <p class="network-affiliation"><strong>Affiliation:</strong> Faculty of Electronic and Artificial Intelligence, University of Danang; LYDINC Institute of Education and Engineering–Technology.</p>
     <p class="network-interests"><strong>Research interests:</strong> Biophotonics, medical imaging, 3D reconstruction, 3D printing, and eHealth.</p>
   </article>
 
@@ -39,7 +39,7 @@ nav_order: 4
   </article>
 
   <article class="network-person">
-    <a class="network-photo-link network-photo-kha" href="https://drive.google.com/file/d/13LiRbks43R7QY0a4IwiRMQo9bkjJVKoX/view" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/nguyen-ngoc-tram-kha.png' | relative_url }}" alt="MEd. Nguyen Ngoc Tram Kha"></a>
+    <a class="network-photo-link" href="https://drive.google.com/file/d/13LiRbks43R7QY0a4IwiRMQo9bkjJVKoX/view" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/nguyen-ngoc-tram-kha.png' | relative_url }}" alt="MEd. Nguyen Ngoc Tram Kha"></a>
     <h3><a href="https://drive.google.com/file/d/13LiRbks43R7QY0a4IwiRMQo9bkjJVKoX/view" target="_blank" rel="noopener">MEd. Nguyen Ngoc Tram Kha</a></h3>
     <p class="network-role">STEAM Academic Manager · Curriculum Developer</p>
     <p class="network-affiliation"><strong>Affiliation:</strong> LYDEdu-STEAM, L.Y.D.I.N.C Ltd. Co.</p>
@@ -53,7 +53,7 @@ nav_order: 4
   <article class="network-person">
     <a class="network-photo-link" href="https://www.linkedin.com/in/xuan-dat-ho/" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/ho-xuan-dat.png' | relative_url }}" alt="Ho Xuan Dat"></a>
     <h3><a href="https://www.linkedin.com/in/xuan-dat-ho/" target="_blank" rel="noopener">Ho Xuan Dat</a></h3>
-    <p class="network-role">PhD Candidate · Research Collaborator</p>
+    <p class="network-role">PhD Candidate</p>
     <p class="network-affiliation"><strong>Affiliation:</strong> Deakin Applied Artificial Intelligence Initiative.</p>
     <p class="network-interests"><strong>Research interests:</strong> AI for Science, physics-informed machine learning, and learned simulators for particle dynamics.</p>
   </article>
@@ -61,8 +61,8 @@ nav_order: 4
   <article class="network-person">
     <a class="network-photo-link" href="https://www.linkedin.com/in/ha-tran-5b65b2247/" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/ha-tran.png' | relative_url }}" alt="Ha Tran"></a>
     <h3><a href="https://www.linkedin.com/in/ha-tran-5b65b2247/" target="_blank" rel="noopener">Ha Tran</a></h3>
-    <p class="network-role">Research Collaborator</p>
-    <p class="network-affiliation"><strong>Affiliation:</strong> LYDINC research network.</p>
+    <p class="network-role">>PhD Candidate</p>
+    <p class="network-affiliation"><strong>Affiliation:</strong> Deakin University.</p>
     <p class="network-interests"><strong>Research interests:</strong> Quantum computing and machine learning, deep learning, and speech and motion signal processing.</p>
   </article>
 
