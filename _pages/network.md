@@ -73,4 +73,20 @@ nav_order: 4
     <p class="network-affiliation"><strong>Affiliation:</strong> REFINE Engineering, Singapore.</p>
     <p class="network-interests"><strong>Research interests:</strong> Control automation engineering and electrical systems.</p>
   </article>
+
+  <article class="network-person">
+    <a class="network-photo-link" href="https://www.linkedin.com/in/hanh-phan-5ab360373/" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/phan-nu-kieu-hanh.png' | relative_url }}" alt="Engineer Phan Nu Kieu Hanh"></a>
+    <h3><a href="https://www.linkedin.com/in/hanh-phan-5ab360373/" target="_blank" rel="noopener">Engineer Phan Nu Kieu Hanh</a></h3>
+    <p class="network-role">Electronics and Communication Engineering Student · Physical Design</p>
+    <p class="network-affiliation"><strong>Affiliation:</strong> SVC Technologies.</p>
+    <p class="network-interests"><strong>Research interests:</strong> Semiconductor physical design, digital IC and RTL design, CMOS fundamentals, FPGA prototyping, PPA trade-offs, and Verilog-based implementation.</p>
+  </article>
+
+  <article class="network-person">
+    <a class="network-photo-link" href="https://www.linkedin.com/in/hi%E1%BA%BFu-%C4%91o%C3%A0n-533a4b255/" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/doan-minh-hieu.png' | relative_url }}" alt="Engineer Doan Minh Hieu"></a>
+    <h3><a href="https://www.linkedin.com/in/hi%E1%BA%BFu-%C4%91o%C3%A0n-533a4b255/" target="_blank" rel="noopener">Engineer Doan Minh Hieu</a></h3>
+    <p class="network-role">Electronics and Communications Engineering Student · VLSI/ASIC</p>
+    <p class="network-affiliation"><strong>Affiliation:</strong> SVC Technologies.</p>
+    <p class="network-interests"><strong>Research interests:</strong> VLSI, ASIC physical design, digital IC implementation, and RTL-to-layout chip design flows.</p>
+  </article>
 </div>
