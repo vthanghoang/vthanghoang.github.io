@@ -41,7 +41,7 @@ nav_order: 4
   <article class="network-person">
     <a class="network-photo-link" href="https://drive.google.com/file/d/13LiRbks43R7QY0a4IwiRMQo9bkjJVKoX/view" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/nguyen-ngoc-tram-kha.png' | relative_url }}" alt="MEd. Nguyen Ngoc Tram Kha"></a>
     <h3><a href="https://drive.google.com/file/d/13LiRbks43R7QY0a4IwiRMQo9bkjJVKoX/view" target="_blank" rel="noopener">MEd. Nguyen Ngoc Tram Kha</a></h3>
-    <p class="network-role">STEAM Academic Manager · Curriculum Developer</p>
+    <p class="network-role">STEAM Academic Manager</p>
     <p class="network-affiliation"><strong>Affiliation:</strong> LYDEdu-STEAM, L.Y.D.I.N.C Ltd. Co.</p>
     <p class="network-interests"><strong>Research interests:</strong> Physics education, STEAM curriculum design, CDIO-based STEAM programmes, teacher professional development, and educational innovation.</p>
   </article>
@@ -54,7 +54,7 @@ nav_order: 4
     <a class="network-photo-link" href="https://www.linkedin.com/in/xuan-dat-ho/" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/ho-xuan-dat.png' | relative_url }}" alt="Ho Xuan Dat"></a>
     <h3><a href="https://www.linkedin.com/in/xuan-dat-ho/" target="_blank" rel="noopener">Ho Xuan Dat</a></h3>
     <p class="network-role">PhD Candidate</p>
-    <p class="network-affiliation"><strong>Affiliation:</strong> Deakin Applied Artificial Intelligence Initiative.</p>
+    <p class="network-affiliation"><strong>Affiliation:</strong> Deakin Applied Artificial Intelligence Initiative, Deakin University.</p>
     <p class="network-interests"><strong>Research interests:</strong> AI for Science, physics-informed machine learning, and learned simulators for particle dynamics.</p>
   </article>
 
