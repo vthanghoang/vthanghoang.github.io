@@ -17,7 +17,7 @@ nav_order: 4
   <article class="network-person">
     <a class="network-photo-link" href="https://docs.google.com/document/d/1PdTzpTR94o4WjirWe6AoQAlax3Ss6_Jx/edit#heading=h.xqa4ph5hikcq" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/pham-van-tuan.png' | relative_url }}" alt="Assoc. Prof. Dr. Pham Van Tuan"></a>
     <h3><a href="https://docs.google.com/document/d/1PdTzpTR94o4WjirWe6AoQAlax3Ss6_Jx/edit#heading=h.xqa4ph5hikcq" target="_blank" rel="noopener">Assoc. Prof. Dr. Pham Van Tuan</a></h3>
-    <p class="network-role">Vice-Director and Rector, LYDINC Institute of Education and Engineering-Technology, LYDINC Ltd. Co. · AUN-QA Lead Assessor; QAA Assessor; ASIIN Assessor; Vietnam Accreditor</p>
+    <p class="network-role">Vice-Director and Rector, LYDINC Institute of Education and Engineering-Technology, LYDINC Ltd. Co.; AUN-QA Lead Assessor; QAA Assessor; ASIIN Assessor; Vietnam Accreditor</p>
     <p class="network-affiliation"><strong>Affiliation:</strong> LYDINC Institute of Education and Engineering–Technology.</p>
     <p class="network-interests"><strong>Research interests:</strong> Artificial Intelligence and Big Data to Enhance Quality Assurance, Higher Education Strategic KPIs Development, Higher Education Policy Innovation, Competency-based education and Outcome-based Education, CDIO Framework for Curriculum Design and Development, Internal Quality Assurance; External Quality Assurance, Smart City, Artificial Intelligence and Applications, Smart Healthcare in Applications and Devices, Speech/ Image/Audio/Video Processing and Applications, IoT and AI-based Embedded System</p>
   </article>
@@ -25,7 +25,7 @@ nav_order: 4
   <article class="network-person">
     <a class="network-photo-link" href="https://docs.google.com/document/d/1UgY2hpd94QG-qj8DQ4h4g__dnXML5oqb/edit#heading=h.gjdgxs" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/nguyen-thi-anh-thu.png' | relative_url }}" alt="Dr. Nguyen Thi Anh Thu"></a>
     <h3><a href="https://docs.google.com/document/d/1UgY2hpd94QG-qj8DQ4h4g__dnXML5oqb/edit#heading=h.gjdgxs" target="_blank" rel="noopener">Dr. Nguyen Thi Anh Thu</a></h3>
-    <p class="network-role">Founder, Vice Director, L.Y.D.I.N.C Academic Lead and Training Expert in Professional Development, STEAM Education and Innovation</p>
+    <p class="network-role">Founder, Vice Director, L.Y.D.I.N.C; Academic Lead and Training Expert in Professional Development; STEAM Education and Innovation</p>
     <p class="network-affiliation"><strong>Affiliation:</strong> Faculty of Electronic and Artificial Intelligence, University of Danang; LYDINC Institute of Education and Engineering–Technology.</p>
     <p class="network-interests"><strong>Research interests:</strong> Biophotonics, medical imaging, 3D reconstruction, 3D printing, and eHealth.</p>
   </article>
@@ -33,7 +33,7 @@ nav_order: 4
   <article class="network-person">
     <a class="network-photo-link" href="https://scv.udn.vn/ndthanh" target="_blank" rel="noopener"><img src="{{ '/assets/img/network/ngo-dinh-thanh.png' | relative_url }}" alt="Dr. Ngo Dinh Thanh"></a>
     <h3><a href="https://scv.udn.vn/ndthanh" target="_blank" rel="noopener">Dr. Ngo Dinh Thanh</a></h3>
-    <p class="network-role">Lecturer · Embedded Systems and Industrial Automation</p>
+    <p class="network-role">Lecturer</p>
     <p class="network-affiliation"><strong>Affiliation:</strong> University of Science and Technology, University of Danang.</p>
     <p class="network-interests"><strong>Research interests:</strong> LoRaWAN industrial networks, industrial automation and SCADA, embedded devices, and runtime mapping on heterogeneous MPSoCs.</p>
   </article>
